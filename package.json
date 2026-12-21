@@ -1,0 +1,10 @@
+{
+  "name": "short-url-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["backend", "frontend"],
+  "scripts": {
+    "dev": "npm run dev --workspace frontend",
+    "start": "npm start --workspace backend"
+  }
+}

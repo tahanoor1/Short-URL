@@ -1,0 +1,16 @@
+{
+  "name": "short-url-backend",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": { "start": "nodemon index.js" },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "ejs": "^5.0.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.3.3",
+    "shortid": "^2.2.17"
+  },
+  "devDependencies": { "nodemon": "^3.1.14" }
+}
